@@ -1,0 +1,5 @@
+text = input()
+char = input()
+first = text.find(char)
+last = text.rfind(char)
+print(text[:first] + text[last + 1:])
